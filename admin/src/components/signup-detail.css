@@ -1,0 +1,20 @@
+
+.signup-detail .details .label {
+    display: inline-block;
+    width: 120px;
+    text-align: right;
+}
+
+.signup-detail .details .value {
+    font-weight: bold;
+    margin-left: 16px;
+    margin-right: 8px;
+}
+
+.signup-detail .details .details__value-list::after {
+    content: ', ';
+}
+
+.signup-detail .details .details__value-list:last-child::after {
+    content: '';
+}
