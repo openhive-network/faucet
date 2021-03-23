@@ -1,4 +1,4 @@
-# Steem faucet
+# Hive faucet
 
 ## Install
 Download and install Node.js >= 7.7.1 then run
